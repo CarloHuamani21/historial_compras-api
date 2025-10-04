@@ -41,7 +41,7 @@ class Purchase(db.Model):
 @app.route('/compras', methods=['GET'])
 def get_purchase_history():
     """
-    Devuelve la lista completa del historial de compras desde la base de datos.
+    Devuelve la lista completa del historial de compras desde la base de datos
     """
     purchases = Purchase.query.order_by(Purchase.timestamp.desc()).all()
     return jsonify([p.to_dict() for p in purchases])

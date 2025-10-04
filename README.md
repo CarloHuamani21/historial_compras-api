@@ -4,7 +4,7 @@ Este proyecto es una aplicación web completa construida con Flask que sirve com
 
 ## Arquitectura
 
-La aplicación está diseñada con una arquitectura desacoplada que separa la interfaz de usuario del acceso a los datos, todo dentro de una única aplicación Flask para facilitar el despliegue.
+Laa aplicación está diseñada con una arquitectura desacoplada que separa la interfaz de usuario del acceso a los datos, todo dentro de una única aplicación Flask para facilitar el despliegue.
 
 1.  **Aplicación Principal (UI - `app.py`)**:
 
