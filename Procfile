@@ -1,0 +1,1 @@
+web: gunicorn historial_compras-api.historial_compras:app
